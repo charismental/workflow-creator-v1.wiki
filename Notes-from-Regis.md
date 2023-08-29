@@ -1,2 +1,4 @@
 Tried to run this project locally, I think I'm missing an .env file to point the api root to the right place (REACT_APP_BASE_URL).
 That reminds me, we'll have to check when integrating with V1, but I prefer to always have a pair webapp+BFF (backend for the frontend), even if the BFF is mostly proxying to the backend. that way we don't have to deal with cross domain, we can keep the backend off the internet, only allow requests from the BFF.
+
+I'd recommend removing the service worker until we have a way to make the app works offline, or has some custom implementation. I'm concerned it will prompt the admin users to install the 'app', but because it will be part of the admin tool, it won't be a stand alone tool anymore?
